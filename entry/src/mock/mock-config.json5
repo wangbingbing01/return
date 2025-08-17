@@ -1,0 +1,5 @@
+{
+  "@ohos.enterprise.bluetoothManager": {  // 待替换的模块名
+    "source": "src/mock/bluetooth_manager.mock.ets"  // Mock代码的路径，相对于模块根目录
+  }
+}
